@@ -227,3 +227,6 @@ __marimo__/
 
 # Databricks - lokalny folder roboczy
 .databricks/
+
+# Surowe próbki z API BZP (dane osobowe)
+tests/fixtures/bzp/
